@@ -35,7 +35,7 @@ CREATE TABLE dbo.alumnos (
     email NVARCHAR(100) NOT NULL,
     carrera NVARCHAR(80) NOT NULL,
     promedio DECIMAL(4, 2) NOT NULL
-);
+); 
 ```
 
 ### 2. Tabla `dbo.[backup]` (Tabla de Auditoría)
