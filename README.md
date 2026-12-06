@@ -1,4 +1,4 @@
-# Auditoría de Actualizaciones con Triggers en SQL Server
+# Reto Triggers en SQL Server
 
 | Autor |
 | :--- |
