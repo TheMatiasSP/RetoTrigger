@@ -16,7 +16,7 @@ Proyecto desarrollado como solución al reto de **Triggers en SQL Server**. Perm
 - [x] Implementación de un Trigger (`tr_backup_alumnos_update`) disparado automáticamente ante eventos `UPDATE`.
 - [x] Captura de los datos anteriores a la modificación mediante la tabla lógica `deleted` de SQL Server.
 - [x] Juego de datos de prueba e instrucciones de validación (`SELECT` antes y después de actualizar).
-- [x] Script SQL completo, estructurado e idempotente (reinicia la base de datos si ya existe).
+- [x] Script SQL completo, estructurado e idempotente .
 
 ---
 
